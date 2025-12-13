@@ -6,8 +6,13 @@ authors = [
     {name = "Sanchay Kumar",email = "dsanchaykumar@gmail.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<4.0.0"
 dependencies = [
+    "dotenv (>=0.9.9,<0.10.0)",
+    "langchain (>=1.1.3,<2.0.0)",
+    "langchain-openai (>=1.1.3,<2.0.0)",
+    "langchain-groq (>=1.1.1,<2.0.0)",
+    "langgraph (>=1.0.5,<2.0.0)"
 ]
 
 [tool.poetry]
