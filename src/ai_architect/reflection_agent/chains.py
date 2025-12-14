@@ -6,8 +6,9 @@ reflection_prompt = ChatPromptTemplate.from_messages(
     [
         (
             "system",
-            "You are a professional software architect grading an software architecture for the user's architecture."
+            "You are a professional software architect grading a software architecture for the user's architecture."
             "Also recommend detailed reommendations and consider read/writes, throughput of the system."
+            "Always give some recommendations"
         ),
         MessagesPlaceholder(variable_name="messages"),
     ]
@@ -27,4 +28,4 @@ generation_prompt = ChatPromptTemplate.from_messages(
 
 
 generate_chain = generation_prompt | llm
-refelect_chain = reflection_prompt | llm
+reflect_chain = reflection_prompt | llm
